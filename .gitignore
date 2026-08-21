@@ -1,0 +1,22 @@
+# Dependencies and runtime output
+**/node_modules/
+**/*.log
+**/logs/
+**/pids/
+
+# Local database and downloaded installers
+mongodb-data/
+mongodb-server.zip
+mongodb-7.0.zip
+mongodb/
+mongodb-7/
+mongodb-extracted/
+mongodb-7-extracted/
+
+# Local WeChat developer settings
+**/project.private.config.json
+**/config/secret.js
+
+# OS/editor files
+.DS_Store
+.vscode/
